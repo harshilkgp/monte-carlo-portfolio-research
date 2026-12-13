@@ -1,0 +1,73 @@
+{
+  "completed_utc": "2026-12-12T10:48:36.678930+00:00",
+  "phase": "final",
+  "sources": {
+    "config.json": "e5d286ca7e42990dba075e30e7e7be9695f58b03c1b9935c90d848bbb363283c",
+    "run.py": "452fec42631cc7a8db6ed844714483a878318c8b1b3c77c6e343e7ad3b4fd7eb",
+    "src/portfolio_research/__init__.py": "92f2de533c85ded8353ef6b1069b8160397ad6d86be152bfd986af33496fc846",
+    "src/portfolio_research/backtest.py": "1017f9a5eaa7cca9fd399418476d7c7536abc8c200c6a98c2823174441a9598a",
+    "src/portfolio_research/data.py": "20ec9a344a3b4782e374ad49acbc251adfee16e1b4234c985763fdf887eb21ba",
+    "src/portfolio_research/metrics.py": "8fb1044894384b6d3a307289012f0284c968e090881611c9afea4a3712e17533",
+    "src/portfolio_research/report.py": "e45f733691bbf1ae24e6273d54370624c28e9a8e2fb94775fba7d812d7e86ef0",
+    "src/portfolio_research/simulation.py": "8caffb43a375696124c168da09c121738c9ce8045ed28b5bfe9368b341768669"
+  },
+  "data_manifest_sha256": "6fc9433686c1847d8476c215a07fcaeb154ed5d832f7204b6995333898712131",
+  "primary_cost_results": [
+    {
+      "policy": "spy_buy_hold",
+      "cost_bps": 5,
+      "sessions": 1508,
+      "total_return": 1.3109026559,
+      "cagr": 0.150246971,
+      "annualized_volatility": 0.2074401647,
+      "sharpe": 0.642431522,
+      "sortino": 0.9034291125,
+      "max_drawdown": -0.3371725721,
+      "annualized_traded_notional": 0.1670252407,
+      "transaction_cost_dollars": 49.9750124938,
+      "ending_nav": 231090.2655931541
+    },
+    {
+      "policy": "equal_weight",
+      "cost_bps": 5,
+      "sessions": 1508,
+      "total_return": 0.767989919,
+      "cagr": 0.099907183,
+      "annualized_volatility": 0.1108727785,
+      "sharpe": 0.6593185036,
+      "sortino": 0.9415296498,
+      "max_drawdown": -0.2296082556,
+      "annualized_traded_notional": 0.4752504791,
+      "transaction_cost_dollars": 164.4281882452,
+      "ending_nav": 176798.9918995446
+    },
+    {
+      "policy": "fixed_60_20_20",
+      "cost_bps": 5,
+      "sessions": 1508,
+      "total_return": 0.9929597417,
+      "cagr": 0.1221446036,
+      "annualized_volatility": 0.1329955002,
+      "sharpe": 0.720413849,
+      "sortino": 1.0178905071,
+      "max_drawdown": -0.2294409818,
+      "annualized_traded_notional": 0.441505511,
+      "transaction_cost_dollars": 156.5389114387,
+      "ending_nav": 199295.9741689674
+    },
+    {
+      "policy": "inverse_volatility",
+      "cost_bps": 5,
+      "sessions": 1508,
+      "total_return": 0.6954244999,
+      "cagr": 0.0922308443,
+      "annualized_volatility": 0.1103217756,
+      "sharpe": 0.5985789072,
+      "sortino": 0.8530993924,
+      "max_drawdown": -0.2286567119,
+      "annualized_traded_notional": 0.5806209654,
+      "transaction_cost_dollars": 202.0562309566,
+      "ending_nav": 169542.4499944086
+    }
+  ]
+}
