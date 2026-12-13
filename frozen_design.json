@@ -1,0 +1,22 @@
+{
+  "frozen_before_final_utc": "2026-12-12T10:48:09.605895+00:00",
+  "source_hashes": {
+    "config.json": "e5d286ca7e42990dba075e30e7e7be9695f58b03c1b9935c90d848bbb363283c",
+    "run.py": "452fec42631cc7a8db6ed844714483a878318c8b1b3c77c6e343e7ad3b4fd7eb",
+    "src/portfolio_research/__init__.py": "92f2de533c85ded8353ef6b1069b8160397ad6d86be152bfd986af33496fc846",
+    "src/portfolio_research/backtest.py": "1017f9a5eaa7cca9fd399418476d7c7536abc8c200c6a98c2823174441a9598a",
+    "src/portfolio_research/data.py": "20ec9a344a3b4782e374ad49acbc251adfee16e1b4234c985763fdf887eb21ba",
+    "src/portfolio_research/metrics.py": "8fb1044894384b6d3a307289012f0284c968e090881611c9afea4a3712e17533",
+    "src/portfolio_research/report.py": "e45f733691bbf1ae24e6273d54370624c28e9a8e2fb94775fba7d812d7e86ef0",
+    "src/portfolio_research/simulation.py": "8caffb43a375696124c168da09c121738c9ce8045ed28b5bfe9368b341768669"
+  },
+  "data_manifest_sha256": "6fc9433686c1847d8476c215a07fcaeb154ed5d832f7204b6995333898712131",
+  "checks": {
+    "tests": 15,
+    "failures": 0,
+    "errors": 0
+  },
+  "development_summary_sha256": "d35bca332cff60c5812db5df28ebcccf562c6347309ce7556821578c6fa23898",
+  "selection": "Prespecified rules and parameters retained; no search for the highest development Sharpe",
+  "development_completed_utc": "2026-12-12T10:48:09.592842+00:00"
+}

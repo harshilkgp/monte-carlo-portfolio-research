@@ -1,0 +1,33 @@
+{
+  "downloaded_utc": "2026-12-12T10:43:38.022880+00:00",
+  "tickers": [
+    "SPY",
+    "TLT",
+    "GLD"
+  ],
+  "start": "2006-01-01",
+  "end_exclusive": "2026-01-01",
+  "first_return": "2006-01-03",
+  "last_return": "2025-12-31",
+  "rows": 5031,
+  "auto_adjust": true,
+  "return_type": "daily arithmetic total-return proxy",
+  "sources": {
+    "prices": "Yahoo Finance via yfinance.download",
+    "risk_free": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_daily_CSV.zip"
+  },
+  "risk_free_units": "daily decimal return; original percentage divided by100",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "yfinance": "1.8.0"
+  },
+  "files": {
+    "data/raw/adjusted_close.csv": "177da672c19b3ab00cb015c040899010d182c0b48b77d1e0d2b0a749ae95da2b",
+    "data/raw/daily_rf.csv": "a1b96b4c3bbf3b1d66ea65a1571462d57fbbf31ef4605bf7eb344b43ff75d064",
+    "data/raw/french_daily_factors.zip": "22ddbe90cb8a14084074524f6c5c2b7d64f79ae31c7575143cefc0e68e0199fa",
+    "data/raw/yahoo_adjusted_ohlcv.csv": "f02bf1ba931fe5c2d8ae0f2da99ca8237a2eb5f494a5cebb8212985d2483658b",
+    "data/processed/returns_and_rf.csv": "914b36b22ca978731e31bf5a022fe00feda19f9902da9bff5e20e40dd0ca7cc4"
+  }
+}
